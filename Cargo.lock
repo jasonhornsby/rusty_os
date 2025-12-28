@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "rusty_os"
+name = "first_stage"
 version = "0.1.0"

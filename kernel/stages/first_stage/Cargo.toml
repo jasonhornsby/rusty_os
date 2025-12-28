@@ -1,0 +1,4 @@
+[package]
+edition = "2024"
+name = "first_stage"
+version = "0.1.0"
